@@ -97,6 +97,7 @@ Start with `dto/Chat.java` and `dto/Message.java` for the domain model, then rev
 4. Add persistent repository implementations.
 5. Define delivery, retry, ordering, and concurrency behavior before adding real-time transport.
 
-## License
+## Documentation
 
-See [LICENSE](LICENSE).
+- [Architecture and design notes](docs/architecture.md)
+- [Interview guide](docs/interview-guide.md)
